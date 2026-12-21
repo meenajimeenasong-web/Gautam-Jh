@@ -2,7 +2,6 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#fffdf0">
@@ -32,7 +31,6 @@ src="https://www.facebook.com/tr?id=1020171727817836&ev=PageView&noscript=1"
 <!-- END META PIXEL CODE -->
 
 <style>
-
 * {
     margin: 0;
     padding: 0;
@@ -52,19 +50,19 @@ body {
     text-align: center;
 }
 
-/* PROFILE PHOTO */
-
+/* TOP PROFILE PHOTO */
 .profile {
     width: 148px;
     height: 148px;
     border-radius: 50%;
     object-fit: cover;
+    object-position: center;
     border: 2px solid #e4ebfa;
     margin-bottom: 25px;
+    background: white;
 }
 
 /* NAME */
-
 h1 {
     font-size: 34px;
     font-weight: 800;
@@ -78,7 +76,6 @@ h1 {
 }
 
 /* TELEGRAM BUTTON */
-
 .join-btn {
     display: block;
     width: 100%;
@@ -99,8 +96,7 @@ h1 {
     transform: translateY(-2px);
 }
 
-/* HEADING */
-
+/* MAIN HEADING */
 h2 {
     font-size: 29px;
     line-height: 1.4;
@@ -119,7 +115,6 @@ h2 span {
 }
 
 /* EDUCATION BOXES */
-
 .features {
     display: grid;
     gap: 15px;
@@ -151,25 +146,25 @@ h2 span {
     flex-shrink: 0;
 }
 
-/* LARGE BOTTOM PHOTO */
-
+/* BOTTOM ROUND PHOTO */
 .bottom-image {
     width: 100%;
-    max-width: 560px;
+    display: flex;
+    justify-content: center;
     margin: 30px auto;
 }
 
 .bottom-image img {
-    display: block;
-    width: 100%;
-    height: auto;
-    min-height: 300px;
-    object-fit: contain;
-    border-radius: 15px;
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+    border: 3px solid #e4ebfa;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.10);
 }
 
 /* FOOTER */
-
 footer {
     margin-top: 25px;
     color: #777;
@@ -178,9 +173,7 @@ footer {
 }
 
 /* MOBILE RESPONSIVE */
-
 @media(max-width: 420px) {
-
     body {
         padding: 25px 12px;
     }
@@ -202,8 +195,11 @@ footer {
         font-size: 15px;
     }
 
+    .bottom-image img {
+        width: 200px;
+        height: 200px;
+    }
 }
-
 </style>
 </head>
 
@@ -211,8 +207,7 @@ footer {
 
 <div class="container">
 
-    <!-- TOP PROFILE PHOTO -->
-
+    <!-- TOP ROUND PROFILE PHOTO -->
     <img
         class="profile"
         src="https://drive.google.com/uc?export=view&id=1ZSiVI5gqIb8NPUIaig2GYDAOdMDe5qFm"
@@ -220,7 +215,6 @@ footer {
     >
 
     <!-- NAME -->
-
     <h1>GAUTAM JHA</h1>
 
     <p class="subtitle">
@@ -228,7 +222,6 @@ footer {
     </p>
 
     <!-- TELEGRAM BUTTON 1 -->
-
     <a
         href="https://t.me/+lhOvq9nw0lxmM2Q1"
         class="join-btn"
@@ -239,20 +232,16 @@ footer {
     </a>
 
     <!-- MAIN HEADING -->
-
     <h2>
-        Learn Nifty &amp; BankNifty
-        <br>
-        <span>Market Concepts</span>
+        Get daily <span>Nifty &amp; BankNifty</span> levels
+        and market analysis
     </h2>
 
     <p class="description">
-        Free educational content and market-learning
-        updates on Telegram.
+        Free educational updates on Telegram, every market day.
     </p>
 
     <!-- TELEGRAM BUTTON 2 -->
-
     <a
         href="https://t.me/+lhOvq9nw0lxmM2Q1"
         class="join-btn"
@@ -263,17 +252,16 @@ footer {
     </a>
 
     <!-- EDUCATION FEATURES -->
-
     <div class="features">
 
         <div class="feature">
             <div class="icon">↗</div>
-            <div>Nifty &amp; BankNifty Education</div>
+            <div>Daily Nifty &amp; BankNifty Levels</div>
         </div>
 
         <div class="feature">
             <div class="icon">▤</div>
-            <div>Educational Market Content</div>
+            <div>Educational Content</div>
         </div>
 
         <div class="feature">
@@ -283,19 +271,15 @@ footer {
 
     </div>
 
-    <!-- LARGE GOOGLE DRIVE PHOTO -->
-
+    <!-- BOTTOM ROUND PHOTO -->
     <div class="bottom-image">
-
         <img
             src="https://drive.google.com/uc?export=view&id=1ZSiVI5gqIb8NPUIaig2GYDAOdMDe5qFm"
             alt="Gautam Jha Education Photo"
         >
-
     </div>
 
     <!-- FOOTER -->
-
     <footer>
         For educational purposes only.
         This page does not provide investment advice
