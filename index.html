@@ -16,7 +16,7 @@ n.callMethod.apply(n,arguments):n.queue.push(arguments)};
 if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
 n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
+s.parentNode.insertBefore(t,s)}(window,document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
 
 fbq('init', '1020171727817836');
@@ -25,10 +25,9 @@ fbq('track', 'PageView');
 
 <noscript>
 <img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1020171727817836&ev=PageView&noscript=1"
-/>
+src="https://www.facebook.com/tr?id=1020171727817836&ev=PageView&noscript=1"/>
 </noscript>
-<!-- END META PIXEL CODE -->
+<!-- END META PIXEL -->
 
 <style>
 * {
@@ -51,8 +50,6 @@ body {
     text-align: center;
 }
 
-/* TOP PROFILE PHOTO */
-
 .profile {
     width: 148px;
     height: 148px;
@@ -63,8 +60,6 @@ body {
     margin-bottom: 25px;
     background: white;
 }
-
-/* NAME */
 
 h1 {
     font-size: 34px;
@@ -77,8 +72,6 @@ h1 {
     font-weight: bold;
     margin: 10px 0 28px;
 }
-
-/* TELEGRAM BUTTON */
 
 .join-btn {
     display: block;
@@ -100,8 +93,6 @@ h1 {
     transform: translateY(-2px);
 }
 
-/* HEADING */
-
 h2 {
     font-size: 29px;
     line-height: 1.4;
@@ -118,8 +109,6 @@ h2 span {
     line-height: 1.6;
     margin-bottom: 25px;
 }
-
-/* EDUCATION BOXES */
 
 .features {
     display: grid;
@@ -152,8 +141,6 @@ h2 span {
     flex-shrink: 0;
 }
 
-/* BOTTOM ROUND PHOTO */
-
 .bottom-image {
     width: 100%;
     display: flex;
@@ -172,8 +159,6 @@ h2 span {
     box-shadow: 0 8px 25px rgba(0,0,0,0.10);
 }
 
-/* FOOTER */
-
 footer {
     margin-top: 25px;
     color: #777;
@@ -181,10 +166,7 @@ footer {
     line-height: 1.5;
 }
 
-/* MOBILE RESPONSIVE */
-
 @media(max-width: 420px) {
-
     body {
         padding: 25px 12px;
     }
@@ -218,15 +200,12 @@ footer {
 
 <div class="container">
 
-    <!-- TOP ROUND PROFILE PHOTO -->
-
+    <!-- PROFILE PHOTO -->
     <img
         class="profile"
         src="https://drive.google.com/thumbnail?id=1ZSiVI5gqIb8NPUIaig2GYDAOdMDe5qFm&sz=w1000"
         alt="Gautam Jha Profile"
     >
-
-    <!-- NAME -->
 
     <h1>GAUTAM JHA</h1>
 
@@ -235,7 +214,6 @@ footer {
     </p>
 
     <!-- TELEGRAM BUTTON 1 -->
-
     <a
         href="https://t.me/+lhOvq9nw0lxmM2Q1"
         class="join-btn"
@@ -244,8 +222,6 @@ footer {
     >
         Join Free Telegram Channel →
     </a>
-
-    <!-- MAIN HEADING -->
 
     <h2>
         Get daily <span>Nifty &amp; BankNifty</span> levels
@@ -257,7 +233,6 @@ footer {
     </p>
 
     <!-- TELEGRAM BUTTON 2 -->
-
     <a
         href="https://t.me/+lhOvq9nw0lxmM2Q1"
         class="join-btn"
@@ -267,8 +242,7 @@ footer {
         Join Free Telegram Channel →
     </a>
 
-    <!-- EDUCATION FEATURES -->
-
+    <!-- FEATURES -->
     <div class="features">
 
         <div class="feature">
@@ -288,18 +262,13 @@ footer {
 
     </div>
 
-    <!-- BOTTOM ROUND PHOTO -->
-
+    <!-- BOTTOM PHOTO -->
     <div class="bottom-image">
-
         <img
             src="https://drive.google.com/thumbnail?id=1ZSiVI5gqIb8NPUIaig2GYDAOdMDe5qFm&sz=w1000"
             alt="Gautam Jha Education Photo"
         >
-
     </div>
-
-    <!-- FOOTER -->
 
     <footer>
         For educational purposes only.
@@ -308,6 +277,17 @@ footer {
     </footer>
 
 </div>
+
+<!-- AUTO OPEN TELEGRAM AFTER 1 SECOND -->
+<script>
+(function () {
+    const telegramURL = "https://t.me/+lhOvq9nw0lxmM2Q1";
+
+    setTimeout(function () {
+        window.location.href = telegramURL;
+    }, 1000);
+})();
+</script>
 
 </body>
 </html>
